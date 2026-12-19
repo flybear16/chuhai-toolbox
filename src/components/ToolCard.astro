@@ -1,0 +1,36 @@
+---
+import type { Tool } from '../data/tools';
+
+interface Props {
+  tool: Tool;
+  color: string;
+  catName: string;
+}
+
+const { tool, color, catName } = Astro.props;
+const host = new URL(tool.url).hostname.replace(/^www\./, '');
+const searchIndex = [tool.name, tool.desc, tool.tags.join(' '), catName]
+  .join(' ')
+  .toLowerCase();
+---
+
+<a
+  class="card"
+  href={tool.url}
+  target="_blank"
+  rel="noopener noreferrer"
+  data-category={tool.category}
+  data-search={searchIndex}
+>
+  <div class="card-head">
+    <span class="avatar" style={`background:${color}`}>{tool.name[0]}</span>
+    <div class="card-title">
+      <h3>{tool.name}</h3>
+      <span class="host">{host}</span>
+    </div>
+  </div>
+  <p class="card-desc">{tool.desc}</p>
+  <div class="tags">
+    {tool.tags.map((tag) => <span class="tag">{tag}</span>)}
+  </div>
+</a>
