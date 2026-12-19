@@ -1,5 +1,6 @@
 ---
 import type { Tool } from '../data/tools';
+import { getSubcategory } from '../data/tools';
 
 interface Props {
   tool: Tool;
@@ -8,17 +9,17 @@ interface Props {
 }
 
 const { tool, color, catName } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 const host = new URL(tool.url).hostname.replace(/^www\./, '');
-const searchIndex = [tool.name, tool.desc, tool.tags.join(' '), catName]
+const subName = getSubcategory(tool.category, tool.subcategory)?.name ?? '';
+const searchIndex = [tool.name, tool.desc, tool.tags.join(' '), catName, subName]
   .join(' ')
   .toLowerCase();
 ---
 
 <a
   class="card"
-  href={tool.url}
-  target="_blank"
-  rel="noopener noreferrer"
+  href={`${base}tool/${tool.slug}/`}
   data-category={tool.category}
   data-search={searchIndex}
 >
@@ -32,5 +33,6 @@ const searchIndex = [tool.name, tool.desc, tool.tags.join(' '), catName]
   <p class="card-desc">{tool.desc}</p>
   <div class="tags">
     {tool.tags.map((tag) => <span class="tag">{tag}</span>)}
+    <span class="tag detail-tag">详情 →</span>
   </div>
 </a>
