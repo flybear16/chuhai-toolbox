@@ -4,6 +4,7 @@ export const marketingTools: Tool[] = [
   // ── 广告投放 ──────────────────────────────
   {
     slug: 'google-ads',
+    rating: 4.5,
     name: 'Google Ads',
     url: 'https://ads.google.com',
     desc: '全球最大搜索广告平台，海外主力获客渠道',
@@ -16,6 +17,7 @@ export const marketingTools: Tool[] = [
   },
   {
     slug: 'meta-ads',
+    rating: 4.3,
     name: 'Meta Ads',
     url: 'https://business.facebook.com',
     desc: 'Facebook / Instagram 广告投放管理',
@@ -28,6 +30,7 @@ export const marketingTools: Tool[] = [
   },
   {
     slug: 'tiktok-business',
+    rating: 4.3,
     name: 'TikTok for Business',
     url: 'https://www.tiktok.com/business',
     desc: 'TikTok 官方广告与营销工具，短视频流量红利',
@@ -40,6 +43,7 @@ export const marketingTools: Tool[] = [
   },
   {
     slug: 'microsoft-advertising',
+    rating: 4,
     name: 'Microsoft Advertising',
     url: 'https://about.ads.microsoft.com',
     desc: 'Bing 搜索广告，欧美职场人群覆盖好、竞争小',
@@ -52,6 +56,7 @@ export const marketingTools: Tool[] = [
   },
   {
     slug: 'linkedin-ads',
+    rating: 4.1,
     name: 'LinkedIn Ads',
     url: 'https://business.linkedin.com',
     desc: '职场社交广告，B2B 出海获客标配',
@@ -64,6 +69,7 @@ export const marketingTools: Tool[] = [
   },
   {
     slug: 'apple-search-ads',
+    rating: 4.4,
     name: 'Apple Search Ads',
     url: 'https://searchads.apple.com',
     desc: 'App Store 搜索广告，iOS 出海获客主战场',
@@ -78,6 +84,7 @@ export const marketingTools: Tool[] = [
   // ── SEO 与搜索 ──────────────────────────────
   {
     slug: 'ahrefs',
+    rating: 4.8,
     name: 'Ahrefs',
     url: 'https://ahrefs.com',
     desc: '外链分析与关键词研究，SEO 行业标杆',
@@ -90,6 +97,7 @@ export const marketingTools: Tool[] = [
   },
   {
     slug: 'semrush',
+    rating: 4.6,
     name: 'Semrush',
     url: 'https://www.semrush.com',
     desc: 'SEO / SEM / 竞品分析一体化平台',
@@ -102,6 +110,7 @@ export const marketingTools: Tool[] = [
   },
   {
     slug: 'search-console',
+    rating: 4.8,
     name: 'Google Search Console',
     url: 'https://search.google.com/search-console',
     desc: '监控谷歌收录与搜索表现，SEO 起步必备',
@@ -114,6 +123,7 @@ export const marketingTools: Tool[] = [
   },
   {
     slug: 'google-trends',
+    rating: 4.5,
     name: 'Google Trends',
     url: 'https://trends.google.com',
     desc: '谷歌搜索趋势，选品选题的风向标',
@@ -126,6 +136,7 @@ export const marketingTools: Tool[] = [
   },
   {
     slug: 'screaming-frog',
+    rating: 4.5,
     name: 'Screaming Frog',
     url: 'https://www.screamingfrog.co.uk',
     desc: '桌面爬虫审计全站技术 SEO 问题',
@@ -140,6 +151,7 @@ export const marketingTools: Tool[] = [
   // ── 社媒运营 ──────────────────────────────
   {
     slug: 'buffer',
+    rating: 4.4,
     name: 'Buffer',
     url: 'https://buffer.com',
     desc: '多平台社媒内容排期与统一发布',
@@ -152,6 +164,7 @@ export const marketingTools: Tool[] = [
   },
   {
     slug: 'hootsuite',
+    rating: 4,
     name: 'Hootsuite',
     url: 'https://www.hootsuite.com',
     desc: '企业级社媒管理，监控与协作功能全',
@@ -164,6 +177,7 @@ export const marketingTools: Tool[] = [
   },
   {
     slug: 'typefully',
+    rating: 4.5,
     name: 'Typefully',
     url: 'https://typefully.com',
     desc: 'X / Threads 深度创作排期工具',
@@ -176,6 +190,7 @@ export const marketingTools: Tool[] = [
   },
   {
     slug: 'bitly',
+    rating: 4.2,
     name: 'Bitly',
     url: 'https://bitly.com',
     desc: '短链接与二维码，点击数据可追踪',
@@ -188,6 +203,7 @@ export const marketingTools: Tool[] = [
   },
   {
     slug: 'later',
+    rating: 4.2,
     name: 'Later',
     url: 'https://later.com',
     desc: '视觉优先的 Instagram / TikTok 排期工具',
@@ -202,6 +218,7 @@ export const marketingTools: Tool[] = [
   // ── 邮件与触达 ──────────────────────────────
   {
     slug: 'mailchimp',
+    rating: 4.1,
     name: 'Mailchimp',
     url: 'https://mailchimp.com',
     desc: '老牌 EDM 邮件营销平台',
@@ -214,6 +231,7 @@ export const marketingTools: Tool[] = [
   },
   {
     slug: 'klaviyo',
+    rating: 4.6,
     name: 'Klaviyo',
     url: 'https://www.klaviyo.com',
     desc: '电商邮件 + 短信自动化营销，复购利器',
@@ -226,6 +244,7 @@ export const marketingTools: Tool[] = [
   },
   {
     slug: 'brevo',
+    rating: 4.3,
     name: 'Brevo',
     url: 'https://www.brevo.com',
     desc: '邮件/短信/WhatsApp 一体化触达（原 Sendinblue）',
@@ -238,6 +257,7 @@ export const marketingTools: Tool[] = [
   },
   {
     slug: 'kit',
+    rating: 4.4,
     name: 'Kit',
     url: 'https://kit.com',
     desc: '创作者经济的邮件营销（原 ConvertKit）',
@@ -250,6 +270,7 @@ export const marketingTools: Tool[] = [
   },
   {
     slug: 'resend',
+    rating: 4.7,
     name: 'Resend',
     url: 'https://resend.com',
     desc: '开发者友好的事务邮件 API，体验极佳',
@@ -264,6 +285,7 @@ export const marketingTools: Tool[] = [
   // ── 素材与设计 ──────────────────────────────
   {
     slug: 'canva',
+    rating: 4.7,
     name: 'Canva',
     url: 'https://www.canva.com',
     desc: '在线平面设计，广告图与社媒素材快速制作',
@@ -276,6 +298,7 @@ export const marketingTools: Tool[] = [
   },
   {
     slug: 'figma',
+    rating: 4.8,
     name: 'Figma',
     url: 'https://www.figma.com',
     desc: '协作界面设计工具，产品与设计通用语言',
@@ -288,6 +311,7 @@ export const marketingTools: Tool[] = [
   },
   {
     slug: 'unsplash',
+    rating: 4.6,
     name: 'Unsplash',
     url: 'https://unsplash.com',
     desc: '免费商用高清图库，落地页配图来源',
@@ -300,6 +324,7 @@ export const marketingTools: Tool[] = [
   },
   {
     slug: 'remove-bg',
+    rating: 4.4,
     name: 'remove.bg',
     url: 'https://www.remove.bg',
     desc: '一键 AI 抠图，商品图白底处理',
@@ -314,6 +339,7 @@ export const marketingTools: Tool[] = [
   // ── 市场与用户调研 ──────────────────────────────
   {
     slug: 'similarweb',
+    rating: 4.3,
     name: 'Similarweb',
     url: 'https://www.similarweb.com',
     desc: '竞品流量结构与渠道来源分析',
@@ -326,6 +352,7 @@ export const marketingTools: Tool[] = [
   },
   {
     slug: 'hotjar',
+    rating: 4.4,
     name: 'Hotjar',
     url: 'https://www.hotjar.com',
     desc: '用户行为热力图与会话回放，转化优化依据',
@@ -338,6 +365,7 @@ export const marketingTools: Tool[] = [
   },
   {
     slug: 'statista',
+    rating: 4.2,
     name: 'Statista',
     url: 'https://www.statista.com',
     desc: '全球统计数据与行业报告库',

@@ -4,6 +4,7 @@ export const ecommerceTools: Tool[] = [
   // ── 电商平台 ──────────────────────────────
   {
     slug: 'amazon-global-selling',
+    rating: 4.4,
     name: 'Amazon 全球开店',
     url: 'https://sellercentral.amazon.com',
     desc: '亚马逊跨境卖家后台，成熟市场主力渠道',
@@ -16,6 +17,7 @@ export const ecommerceTools: Tool[] = [
   },
   {
     slug: 'tiktok-shop',
+    rating: 4.2,
     name: 'TikTok Shop',
     url: 'https://seller.tiktokglobalshop.com',
     desc: '短视频内容电商，东南亚与英美主要市场',
@@ -28,6 +30,7 @@ export const ecommerceTools: Tool[] = [
   },
   {
     slug: 'shopee',
+    rating: 4.2,
     name: 'Shopee 虾皮',
     url: 'https://shopee.com',
     desc: '东南亚与中国台湾头部电商平台',
@@ -40,6 +43,7 @@ export const ecommerceTools: Tool[] = [
   },
   {
     slug: 'aliexpress',
+    rating: 4.2,
     name: '速卖通 AliExpress',
     url: 'https://sell.aliexpress.com',
     desc: '阿里旗下跨境出口平台，覆盖俄语/西语市场',
@@ -52,6 +56,7 @@ export const ecommerceTools: Tool[] = [
   },
   {
     slug: 'temu',
+    rating: 3.8,
     name: 'Temu',
     url: 'https://www.temu.com',
     desc: '拼多多旗下跨境平台，全托管模式出海',
@@ -64,6 +69,7 @@ export const ecommerceTools: Tool[] = [
   },
   {
     slug: 'etsy',
+    rating: 4.4,
     name: 'Etsy',
     url: 'https://www.etsy.com',
     desc: '手工艺与创意商品平台，设计出海好去处',
@@ -76,6 +82,7 @@ export const ecommerceTools: Tool[] = [
   },
   {
     slug: 'ebay',
+    rating: 4,
     name: 'eBay',
     url: 'https://www.ebay.com',
     desc: '老牌拍卖与二手电商平台',
@@ -90,6 +97,7 @@ export const ecommerceTools: Tool[] = [
   // ── 独立站建站 ──────────────────────────────
   {
     slug: 'shopify',
+    rating: 4.8,
     name: 'Shopify',
     url: 'https://www.shopify.com',
     desc: '独立站建站首选，插件生态最丰富',
@@ -102,6 +110,7 @@ export const ecommerceTools: Tool[] = [
   },
   {
     slug: 'woocommerce',
+    rating: 4.5,
     name: 'WooCommerce',
     url: 'https://woocommerce.com',
     desc: 'WordPress 电商插件，开源可完全自持',
@@ -115,6 +124,7 @@ export const ecommerceTools: Tool[] = [
   },
   {
     slug: 'shoplazza',
+    rating: 4,
     name: '店匠 Shoplazza',
     url: 'https://www.shoplazza.com',
     desc: '国内团队做的跨境独立站 SaaS，本土服务好',
@@ -127,6 +137,7 @@ export const ecommerceTools: Tool[] = [
   },
   {
     slug: 'bigcommerce',
+    rating: 4.2,
     name: 'BigCommerce',
     url: 'https://www.bigcommerce.com',
     desc: '企业级开源 SaaS 电商，API 能力强',
@@ -141,6 +152,7 @@ export const ecommerceTools: Tool[] = [
   // ── 选品与竞品 ──────────────────────────────
   {
     slug: 'jungle-scout',
+    rating: 4.3,
     name: 'Jungle Scout',
     url: 'https://www.junglescout.com',
     desc: '亚马逊选品与市场销量估算',
@@ -153,6 +165,7 @@ export const ecommerceTools: Tool[] = [
   },
   {
     slug: 'helium-10',
+    rating: 4.4,
     name: 'Helium 10',
     url: 'https://www.helium10.com',
     desc: '亚马逊关键词、选品与 Listing 优化一体化',
@@ -165,6 +178,7 @@ export const ecommerceTools: Tool[] = [
   },
   {
     slug: 'keepa',
+    rating: 4.6,
     name: 'Keepa',
     url: 'https://keepa.com',
     desc: '亚马逊价格与销量历史追踪',
@@ -177,6 +191,7 @@ export const ecommerceTools: Tool[] = [
   },
   {
     slug: 'smartscout',
+    rating: 4.3,
     name: 'SmartScout',
     url: 'https://smartscout.com',
     desc: '亚马逊全盘视角：卖家、品牌、类目结构分析',
@@ -191,6 +206,7 @@ export const ecommerceTools: Tool[] = [
   // ── 物流与履约 ──────────────────────────────
   {
     slug: '17track',
+    rating: 4.4,
     name: '17TRACK',
     url: 'https://www.17track.net',
     desc: '全球物流单号追踪聚合，支持 API 接入',
@@ -203,6 +219,7 @@ export const ecommerceTools: Tool[] = [
   },
   {
     slug: 'shipstation',
+    rating: 4.4,
     name: 'ShipStation',
     url: 'https://www.shipstation.com',
     desc: '多渠道订单打单发货管理',
@@ -215,6 +232,7 @@ export const ecommerceTools: Tool[] = [
   },
   {
     slug: 'easyship',
+    rating: 4.3,
     name: 'Easyship',
     url: 'https://www.easyship.com',
     desc: '跨境物流比价与关税税费计算',
@@ -227,6 +245,7 @@ export const ecommerceTools: Tool[] = [
   },
   {
     slug: 'freightos',
+    rating: 4.1,
     name: 'Freightos',
     url: 'https://www.freightos.com',
     desc: '国际海运空运运价实时比价',
@@ -239,6 +258,7 @@ export const ecommerceTools: Tool[] = [
   },
   {
     slug: 'shippo',
+    rating: 4.3,
     name: 'Shippo',
     url: 'https://goshippo.com',
     desc: '发货 API 与折扣面单，开发者友好',

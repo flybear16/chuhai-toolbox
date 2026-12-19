@@ -29,6 +29,7 @@ export function getSubcategory(
 export function getRelatedTools(tool: Tool, limit = 4): Tool[] {
   return tools
     .filter((t) => t.subcategory === tool.subcategory && t.slug !== tool.slug)
+    .sort((a, b) => b.rating - a.rating)
     .slice(0, limit);
 }
 

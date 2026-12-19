@@ -32,6 +32,13 @@ const searchIndex = [tool.name, tool.desc, tool.tags.join(' '), catName, subName
   </div>
   <p class="card-desc">{tool.desc}</p>
   <div class="tags">
+    <span class="rating" title={`编辑评分 ${tool.rating.toFixed(1)} / 5`}>
+      <span class="stars" aria-hidden="true">
+        <span class="stars-bg">★★★★★</span>
+        <span class="stars-fill" style={`width:${Math.round((tool.rating / 5) * 1000) / 10}%`}>★★★★★</span>
+      </span>
+      <span class="rating-num">{tool.rating.toFixed(1)}</span>
+    </span>
     {tool.tags.map((tag) => <span class="tag">{tag}</span>)}
     <span class="tag detail-tag">详情 →</span>
   </div>

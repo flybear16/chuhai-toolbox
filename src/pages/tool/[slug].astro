@@ -41,6 +41,15 @@ const related = getRelatedTools(tool, 4);
       </div>
     </header>
 
+    <div class="detail-rating">
+      <span class="stars stars-lg" aria-hidden="true">
+        <span class="stars-bg">★★★★★</span>
+        <span class="stars-fill" style={`width:${Math.round((tool.rating / 5) * 1000) / 10}%`}>★★★★★</span>
+      </span>
+      <strong class="rating-score">{tool.rating.toFixed(1)}</strong>
+      <span class="rating-note">/ 5 · 编辑评分，仅供参考</span>
+    </div>
+
     <div class="detail-actions">
       <a class="btn btn-primary" href={tool.url} target="_blank" rel="noopener noreferrer">访问官网 ↗</a>
       {tool.repo && (
@@ -75,6 +84,6 @@ const related = getRelatedTools(tool, 4);
     )}
 
     <p class="back-link"><a href={base}>← 返回工具箱</a></p>
-    <p class="disclaimer-note">信息整理自公开网络，具体功能与价格以 {host} 官方页面为准。</p>
+    <p class="disclaimer-note">信息整理自公开网络，具体功能与价格以 {host} 官方页面为准；评分为编辑主观评分，不代表官方立场。</p>
   </main>
 </Layout>

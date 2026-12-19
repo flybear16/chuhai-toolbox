@@ -4,6 +4,7 @@ export const paymentTools: Tool[] = [
   // ── 在线收单 ──────────────────────────────
   {
     slug: 'stripe',
+    rating: 4.9,
     name: 'Stripe',
     url: 'https://stripe.com',
     desc: '全球在线支付与订阅计费，开发者体验最佳',
@@ -16,6 +17,7 @@ export const paymentTools: Tool[] = [
   },
   {
     slug: 'paypal',
+    rating: 4.1,
     name: 'PayPal',
     url: 'https://www.paypal.com',
     desc: '覆盖最广的电子钱包，海外用户信任度高',
@@ -28,6 +30,7 @@ export const paymentTools: Tool[] = [
   },
   {
     slug: 'paddle',
+    rating: 4.4,
     name: 'Paddle',
     url: 'https://www.paddle.com',
     desc: 'MoR 模式收单，替你搞定全球销售税',
@@ -40,6 +43,7 @@ export const paymentTools: Tool[] = [
   },
   {
     slug: 'lemon-squeezy',
+    rating: 4.5,
     name: 'Lemon Squeezy',
     url: 'https://www.lemonsqueezy.com',
     desc: '数字产品收单，MoR 模式省去税务麻烦',
@@ -54,6 +58,7 @@ export const paymentTools: Tool[] = [
   // ── 跨境收款与账户 ──────────────────────────────
   {
     slug: 'airwallex',
+    rating: 4.4,
     name: 'Airwallex 空中云汇',
     url: 'https://www.airwallex.com',
     desc: '跨境收款、多币种账户与全球付款',
@@ -66,6 +71,7 @@ export const paymentTools: Tool[] = [
   },
   {
     slug: 'payoneer',
+    rating: 4.1,
     name: 'Payoneer 派安盈',
     url: 'https://www.payoneer.com',
     desc: '平台卖家收款与供应商付款',
@@ -78,6 +84,7 @@ export const paymentTools: Tool[] = [
   },
   {
     slug: 'pingpong',
+    rating: 4.2,
     name: 'PingPong',
     url: 'https://www.pingpongx.com',
     desc: '跨境电商收款，费率友好提现便捷',
@@ -90,6 +97,7 @@ export const paymentTools: Tool[] = [
   },
   {
     slug: 'wise',
+    rating: 4.6,
     name: 'Wise',
     url: 'https://wise.com',
     desc: '多币种账户与国际转账，汇率透明',
@@ -102,6 +110,7 @@ export const paymentTools: Tool[] = [
   },
   {
     slug: 'worldfirst',
+    rating: 4.2,
     name: '万里汇 WorldFirst',
     url: 'https://www.worldfirst.com',
     desc: '阿里系跨境收款，多平台回款管理',
@@ -116,6 +125,7 @@ export const paymentTools: Tool[] = [
   // ── 海外主体与团队 ──────────────────────────────
   {
     slug: 'stripe-atlas',
+    rating: 4.5,
     name: 'Stripe Atlas',
     url: 'https://stripe.com/atlas',
     desc: '一键注册美国公司、银行账户与税号',
@@ -128,6 +138,7 @@ export const paymentTools: Tool[] = [
   },
   {
     slug: 'firstbase',
+    rating: 4.2,
     name: 'Firstbase',
     url: 'https://firstbase.io',
     desc: '远程注册美国公司的一站式平台',
@@ -140,6 +151,7 @@ export const paymentTools: Tool[] = [
   },
   {
     slug: 'deel',
+    rating: 4.4,
     name: 'Deel',
     url: 'https://www.deel.com',
     desc: '全球雇佣与远程团队薪酬合规平台',
@@ -152,6 +164,7 @@ export const paymentTools: Tool[] = [
   },
   {
     slug: 'remote',
+    rating: 4.2,
     name: 'Remote',
     url: 'https://remote.com',
     desc: '全球雇佣 EOR 平台，股权与福利方案全',
@@ -166,6 +179,7 @@ export const paymentTools: Tool[] = [
   // ── 税务 ──────────────────────────────
   {
     slug: 'avalara',
+    rating: 4.3,
     name: 'Avalara',
     url: 'https://www.avalara.com',
     desc: '销售税 / VAT 自动计算与申报',
@@ -178,6 +192,7 @@ export const paymentTools: Tool[] = [
   },
   {
     slug: 'taxjar',
+    rating: 4.3,
     name: 'TaxJar',
     url: 'https://www.taxjar.com',
     desc: '美国销售税计算与申报，中小卖家友好',
@@ -190,6 +205,7 @@ export const paymentTools: Tool[] = [
   },
   {
     slug: 'quaderno',
+    rating: 4.2,
     name: 'Quaderno',
     url: 'https://quaderno.io',
     desc: '数字业务全球税务合规与自动发票',
@@ -204,6 +220,7 @@ export const paymentTools: Tool[] = [
   // ── 隐私与合规 ──────────────────────────────
   {
     slug: 'termly',
+    rating: 4.2,
     name: 'Termly',
     url: 'https://termly.io',
     desc: 'GDPR / CCPA 隐私政策与 Cookie 合规生成',
@@ -216,6 +233,7 @@ export const paymentTools: Tool[] = [
   },
   {
     slug: 'iubenda',
+    rating: 4.3,
     name: 'iubenda',
     url: 'https://www.iubenda.com',
     desc: '隐私政策与 Cookie 横幅，多法域合规',
@@ -230,6 +248,7 @@ export const paymentTools: Tool[] = [
   // ── 商标与知识产权 ──────────────────────────────
   {
     slug: 'wipo-madrid',
+    rating: 4.6,
     name: 'WIPO 马德里体系',
     url: 'https://www.wipo.int/madrid/',
     desc: '国际商标注册官方渠道，一次申请多国生效',
@@ -242,6 +261,7 @@ export const paymentTools: Tool[] = [
   },
   {
     slug: 'uspto',
+    rating: 4.4,
     name: 'USPTO',
     url: 'https://www.uspto.gov',
     desc: '美国专利商标局官网，美国商标直申渠道',

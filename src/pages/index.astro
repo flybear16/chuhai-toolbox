@@ -8,7 +8,9 @@ const byCategory = categories.map((cat) => ({
   groups: cat.subcategories
     .map((sub) => ({
       sub,
-      items: tools.filter((t) => t.category === cat.id && t.subcategory === sub.id),
+      items: tools
+        .filter((t) => t.category === cat.id && t.subcategory === sub.id)
+        .sort((a, b) => b.rating - a.rating),
     }))
     .filter((g) => g.items.length > 0),
 }));

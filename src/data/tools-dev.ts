@@ -4,6 +4,7 @@ export const devTools: Tool[] = [
   // ── 基础设施与部署 ──────────────────────────────
   {
     slug: 'cloudflare',
+    rating: 4.9,
     name: 'Cloudflare',
     url: 'https://www.cloudflare.com',
     desc: '全球 CDN、DNS 与边缘计算，出海建站的基础设施首选',
@@ -16,6 +17,7 @@ export const devTools: Tool[] = [
   },
   {
     slug: 'cloudflare-r2',
+    rating: 4.7,
     name: 'Cloudflare R2',
     url: 'https://www.cloudflare.com/products/r2/',
     desc: '兼容 S3 的对象存储，零出口流量费，存图片素材很划算',
@@ -28,6 +30,7 @@ export const devTools: Tool[] = [
   },
   {
     slug: 'vercel',
+    rating: 4.8,
     name: 'Vercel',
     url: 'https://vercel.com',
     desc: '前端与全栈应用托管，预览部署体验一流',
@@ -40,6 +43,7 @@ export const devTools: Tool[] = [
   },
   {
     slug: 'netlify',
+    rating: 4.4,
     name: 'Netlify',
     url: 'https://www.netlify.com',
     desc: '静态站与 Serverless 函数托管平台',
@@ -52,6 +56,7 @@ export const devTools: Tool[] = [
   },
   {
     slug: 'railway',
+    rating: 4.5,
     name: 'Railway',
     url: 'https://railway.com',
     desc: '一键部署后端服务的云平台，免运维体验好',
@@ -64,6 +69,7 @@ export const devTools: Tool[] = [
   },
   {
     slug: 'render',
+    rating: 4.3,
     name: 'Render',
     url: 'https://render.com',
     desc: 'Heroku 替代品，托管 Web 服务与定时任务',
@@ -76,6 +82,7 @@ export const devTools: Tool[] = [
   },
   {
     slug: 'fly-io',
+    rating: 4.4,
     name: 'Fly.io',
     url: 'https://fly.io',
     desc: '把容器部署到离用户最近的全球机房',
@@ -90,6 +97,7 @@ export const devTools: Tool[] = [
   // ── 数据库与后端服务 ──────────────────────────────
   {
     slug: 'supabase',
+    rating: 4.8,
     name: 'Supabase',
     url: 'https://supabase.com',
     desc: '开源 Firebase 替代：Postgres + Auth + 存储 + 实时',
@@ -103,6 +111,7 @@ export const devTools: Tool[] = [
   },
   {
     slug: 'firebase',
+    rating: 4.3,
     name: 'Firebase',
     url: 'https://firebase.google.com',
     desc: '谷歌系移动后端全家桶，App 出海常用',
@@ -115,6 +124,7 @@ export const devTools: Tool[] = [
   },
   {
     slug: 'neon',
+    rating: 4.5,
     name: 'Neon',
     url: 'https://neon.tech',
     desc: 'Serverless Postgres，按量计费秒级扩缩',
@@ -127,6 +137,7 @@ export const devTools: Tool[] = [
   },
   {
     slug: 'upstash',
+    rating: 4.5,
     name: 'Upstash',
     url: 'https://upstash.com',
     desc: 'Serverless Redis 与消息队列，按请求计费',
@@ -139,6 +150,7 @@ export const devTools: Tool[] = [
   },
   {
     slug: 'turso',
+    rating: 4.3,
     name: 'Turso',
     url: 'https://turso.tech',
     desc: '基于 libSQL 的边缘 SQLite，读延迟极低',
@@ -151,6 +163,7 @@ export const devTools: Tool[] = [
   },
   {
     slug: 'mongodb-atlas',
+    rating: 4.4,
     name: 'MongoDB Atlas',
     url: 'https://www.mongodb.com/atlas',
     desc: 'MongoDB 官方云托管，文档数据库老牌之选',
@@ -165,6 +178,7 @@ export const devTools: Tool[] = [
   // ── 多语言与翻译 ──────────────────────────────
   {
     slug: 'i18next',
+    rating: 4.7,
     name: 'i18next',
     url: 'https://www.i18next.com',
     desc: '最流行的前端国际化框架，多语言站点必备',
@@ -178,6 +192,7 @@ export const devTools: Tool[] = [
   },
   {
     slug: 'crowdin',
+    rating: 4.5,
     name: 'Crowdin',
     url: 'https://crowdin.com',
     desc: '本地化翻译管理平台，可与开发流程深度集成',
@@ -190,6 +205,7 @@ export const devTools: Tool[] = [
   },
   {
     slug: 'lokalise',
+    rating: 4.4,
     name: 'Lokalise',
     url: 'https://www.lokalise.com',
     desc: '面向 App/Web 的翻译与本地化协作平台',
@@ -202,6 +218,7 @@ export const devTools: Tool[] = [
   },
   {
     slug: 'phrase',
+    rating: 4.2,
     name: 'Phrase',
     url: 'https://phrase.com',
     desc: '老牌本地化管理平台（原 PhraseApp）',
@@ -214,6 +231,7 @@ export const devTools: Tool[] = [
   },
   {
     slug: 'deepl',
+    rating: 4.8,
     name: 'DeepL',
     url: 'https://www.deepl.com',
     desc: '高质量 AI 翻译，提供 API 与术语表支持',
@@ -226,6 +244,7 @@ export const devTools: Tool[] = [
   },
   {
     slug: 'immersive-translate',
+    rating: 4.8,
     name: '沉浸式翻译',
     url: 'https://immersivetranslate.com',
     desc: '双语对照网页翻译插件，出海人日常利器',
@@ -240,6 +259,7 @@ export const devTools: Tool[] = [
   // ── 分析与监控 ──────────────────────────────
   {
     slug: 'plausible',
+    rating: 4.6,
     name: 'Plausible',
     url: 'https://plausible.io',
     desc: '隐私友好的网站统计，无需 Cookie 横幅',
@@ -253,6 +273,7 @@ export const devTools: Tool[] = [
   },
   {
     slug: 'posthog',
+    rating: 4.7,
     name: 'PostHog',
     url: 'https://posthog.com',
     desc: '开源产品分析全家桶：埋点、回放、实验、特征开关',
@@ -266,6 +287,7 @@ export const devTools: Tool[] = [
   },
   {
     slug: 'umami',
+    rating: 4.5,
     name: 'Umami',
     url: 'https://umami.is',
     desc: '轻量开源自托管统计，一条 Docker 命令跑起来',
@@ -279,6 +301,7 @@ export const devTools: Tool[] = [
   },
   {
     slug: 'google-analytics',
+    rating: 4.2,
     name: 'Google Analytics',
     url: 'https://analytics.google.com',
     desc: '谷歌官方免费统计，生态对接最广',
@@ -291,6 +314,7 @@ export const devTools: Tool[] = [
   },
   {
     slug: 'sentry',
+    rating: 4.8,
     name: 'Sentry',
     url: 'https://sentry.io',
     desc: '错误监控与性能追踪，线上问题秒级定位',

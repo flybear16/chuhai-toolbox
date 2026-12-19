@@ -28,6 +28,8 @@ export interface Tool {
   features: string[];
   /** 详情页适用场景 */
   fit: string;
+  /** 编辑评分（0-5，一位小数） */
+  rating: number;
   /** 开源项目的 GitHub 仓库（可选） */
   repo?: string;
 }
